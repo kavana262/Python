@@ -147,5 +147,14 @@ info("Dhanya",45,20)
 #eg2
 def add(a,b,c):
     return a+b+c
-add(2,3,4)
-add(5,6,7)
+print(add(2,3,4))
+print(add(5,6,7))
+
+
+#return=the return statement is used a value back from a function
+def sub(a,b):
+    return a-b
+print(sub(23,20))
+
+
+#Default Arguments=A default argument is a value already assigned to a parameter in a function definition.

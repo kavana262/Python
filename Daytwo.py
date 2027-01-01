@@ -158,3 +158,23 @@ print(sub(23,20))
 
 
 #Default Arguments=A default argument is a value already assigned to a parameter in a function definition.
+def greet(name="Kavana"):
+    print("Hello", name)
+
+greet()
+greet("Rahul")
+#eg
+def student(name="Kavana", age=20):
+    print(name)
+    print(age)
+
+student()
+student("Rahul", 21)
+#Non-default parameters must come before default parameters.
+#eg:correct
+def student(name, age=20):
+    print(name, age)
+
+ #incorrect
+def student(age=20, name):
+    print(name, age)    
